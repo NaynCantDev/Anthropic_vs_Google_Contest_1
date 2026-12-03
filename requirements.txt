@@ -1,0 +1,4 @@
+# pygame has no wheels for Python 3.14+; pygame-ce is a drop-in replacement there.
+pygame>=2.1; python_version < "3.14"
+pygame-ce>=2.4; python_version >= "3.14"
+numpy>=1.21

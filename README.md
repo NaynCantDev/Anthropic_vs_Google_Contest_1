@@ -22,7 +22,7 @@ bằng code**, không có một file asset nào.
 
 ```bash
 pip install -r requirements.txt      # pygame + numpy
-python main.py
+python main.py                       # dùng `python`, không dùng `py` (launcher `py` có thể chọn Python khác)
 ```
 
 * Python 3.8+ · pygame 2.1+ hoặc `pygame-ce` · numpy. Đã kiểm thử trên Python 3.12 + pygame 2.6 và Python 3.14 + pygame-ce 2.5 (`requirements.txt` tự chọn `pygame-ce` cho Python ≥ 3.14).

@@ -13,7 +13,11 @@ try:
     import numpy  # noqa: F401
     import pygame  # noqa: F401
 except ImportError as exc:  # pragma: no cover
-    sys.exit(f"Missing dependency: {exc.name}. Install with:  pip install -r requirements.txt")
+    sys.exit(
+        f"Missing dependency: {exc.name} (Python {sys.version.split()[0]} at {sys.executable}).\n"
+        f"Install it for THIS interpreter with:\n"
+        f'  "{sys.executable}" -m pip install -r requirements.txt'
+    )
 
 from momentum.app import main
 
